@@ -103,19 +103,9 @@ Bootloader integration • Kernel development • Low-level C & Assembly
 
 **Self-hosted developer portfolio with full CMS admin dashboard.**
 
-Next.js 15 • Admin CMS • Blog • Blog • Contact form • ISR • Vercel deployment
+Next.js 15 • Admin CMS • Blog • Contact form • ISR • Vercel deployment
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
----
-
-### [📝 CBT Exam Portal](https://github.com/ASHURA1800/cbt-exam-portal)
-
-**Multilingual exam system with 107,000+ AI-generated questions across 9 languages.**
-
-Streamlit • Multilingual • Admin panel • Ollama integration • DevContainer
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
 ---
 
@@ -126,6 +116,16 @@ Streamlit • Multilingual • Admin panel • Ollama integration • DevContain
 Jupyter Notebook • Deep learning • Computer vision
 
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+---
+
+### [🧠 MONET-IQ](https://github.com/ASHURA1800/MONET-IQ)
+
+**MONET-IQ — An intelligent project exploring AI concepts.**
+
+Python • AI/ML • Research
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 ---
 
