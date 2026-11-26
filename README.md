@@ -53,7 +53,6 @@ I'm a developer passionate about building everything from **low-level operating 
 <p align="center">
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white&color=0a0a1a&labelColor=000000" alt="Next.js">
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white&color=0a0a1a&labelColor=06B6D4" alt="Tailwind CSS">
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white&color=0a0a1a&labelColor=FF4B4B" alt="Streamlit">
   <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black&color=0a0a1a&labelColor=61DAFB" alt="React">
 </p>
 
@@ -73,7 +72,6 @@ I'm a developer passionate about building everything from **low-level operating 
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white&color=0a0a1a&labelColor=2088FF" alt="GitHub Actions">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white&color=0a0a1a&labelColor=2496ED" alt="Docker">
   <img src="https://img.shields.io/badge/QEMU-FF6600?style=for-the-badge&logo=qemu&logoColor=white&color=0a0a1a&labelColor=FF6600" alt="QEMU">
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white&color=0a0a1a&labelColor=000000" alt="Ollama">
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white&color=0a0a1a&labelColor=F37626" alt="Jupyter">
 </p>
 
