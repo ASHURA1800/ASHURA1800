@@ -201,20 +201,6 @@ TypeScript • CLI tool • AI agent • Developer productivity
 
 <br>
 
-## 🌐 Connect With Me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-ASHURA1800-181717?style=for-the-badge&logo=github&logoColor=white&color=0a0a1a&labelColor=181717)](https://github.com/ASHURA1800)
-
-</div>
-
-<br>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" height="4px">
-
-<br>
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&text=&fontSize=10&fontColor=ffffff&animation=twinkling" alt="Footer" />
 </p>
