@@ -185,13 +185,14 @@ TypeScript • CLI tool • AI agent • Developer productivity
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/contribution-snake-static.svg">
-    <img src="assets/contribution-snake.svg" alt="Animated isometric GitHub contribution snake" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ASHURA1800/ASHURA1800/output/github-contribution-grid-snake-dark.svg?palette=github-dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ASHURA1800/ASHURA1800/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/ASHURA1800/ASHURA1800/output/github-contribution-grid-snake.svg" width="100%">
   </picture>
 </p>
 
 <p align="center">
-  <i>Isometric 3D visualization of my GitHub contributions — auto-updated daily via GitHub Actions</i>
+  <i>Animated visualization of my GitHub contributions — auto-updated every 12 hours via GitHub Actions</i>
 </p>
 
 <br>
