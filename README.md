@@ -181,6 +181,25 @@ TypeScript • CLI tool • AI agent • Developer productivity
 
 <br>
 
+## ⚡ Contribution Matrix
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/contribution-snake-static.svg">
+    <img src="assets/contribution-snake.svg" alt="Animated isometric GitHub contribution snake" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <i>Isometric 3D visualization of my GitHub contributions — auto-updated daily via GitHub Actions</i>
+</p>
+
+<br>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" height="4px">
+
+<br>
+
 ## 🌐 Connect With Me
 
 <div align="center">

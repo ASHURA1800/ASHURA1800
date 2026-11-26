@@ -1,0 +1,29 @@
+name: Update 3D contribution snake
+
+on:
+  schedule:
+    - cron: "23 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate isometric snake from public contribution history
+        env:
+          GITHUB_USERNAME: ASHURA1800
+        run: python scripts/generate_snake.py
+      - name: Commit generated artwork
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: refresh 3D contribution snake"
+          file_pattern: "assets/*.svg"
